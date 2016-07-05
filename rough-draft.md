@@ -17,14 +17,21 @@ As a (type of user), I want (some goal) so that (some reason). <br>
 - Review previous sprint's burndown rate
 - Review previous sprint's tickets with complications
 - Asses amount of points we can achieve in this sprint
-- Defnition of done - esp on first pass, how far do you go with it?
-- Better ways of merging pull requests - set a timer/slack reminder to check for pull requests
+- Definition of done - esp on first pass, how far do you go with it?
+-- keep each ticket as contained as possible, when you feel like oyure gonna blow it out just push out what you got and create new tickets
+
+
+
+
+**To Think On: **
+- Better ways of merging pull requests - set a timer/slack reminder to check for pull requests)
 - better ways of ordering things
+- Setting vocab up front
 
 
 Guidelines:
 Talk it out, talk it out, if you're not sure how you're gonna tackle ticket, lets talk it out
-Let's not break until we're totally done. If we gotta we eat or whatever we should 
+Let's not break until we're totally done. If we gotta we eat or whatever we should agree to meet back at a certain time. 
 
 
 
